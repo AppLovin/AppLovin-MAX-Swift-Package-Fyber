@@ -14,7 +14,7 @@ let package = Package(
     ],
     dependencies: [
         .package(url: "https://github.com/AppLovin/AppLovin-MAX-Swift-Package.git", from: "13.0.0"),
-        .package(url: "https://github.com/inner-active/DTExchangeSDK-iOS-SPM.git", exact: "8.5.3")
+        .package(url: "https://github.com/DigitalTurbine/DTExchangeSDK-iOS-SPM.git", exact: "8.5.3")
     ],
     targets: [
         .target(

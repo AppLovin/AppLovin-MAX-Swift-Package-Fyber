@@ -35,7 +35,7 @@ dependencies: [
 ## Included dependencies
 
 - [`AppLovinSDK`](https://github.com/AppLovin/AppLovin-MAX-Swift-Package) (>= 13.0.0)
-- [`DTExchangeSDK`](https://github.com/inner-active/DTExchangeSDK-iOS-SPM) (pinned to the version certified for this adapter release)
+- [`DTExchangeSDK`](https://github.com/DigitalTurbine/DTExchangeSDK-iOS-SPM) (pinned to the version certified for this adapter release)
 
 ## More information
 
