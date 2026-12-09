@@ -28,8 +28,8 @@ let package = Package(
         ),
         .binaryTarget(
             name: "AppLovinMediationFyberAdapter",
-            url: "https://artifacts.applovin.com/ios/com/applovin/mediation/fyber-adapter/AppLovinMediationFyberAdapter-8.5.3.0.zip",
-            checksum: "1d9aec2d2d1cf5fd651dd684cd9e44c82b6dd417222bb46dbe46a8ac348485a6"
+            url: "https://artifacts.applovin.com/ios/com/applovin/mediation/fyber-adapter/AppLovinMediationFyberAdapter-8.5.3.1.zip",
+            checksum: "7f2472977c2169932e2386cfc91e69d42e9ac0988fe66fcade6caa2f75116274"
         )
     ]
 )
