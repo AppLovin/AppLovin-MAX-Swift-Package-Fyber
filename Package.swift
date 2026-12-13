@@ -14,7 +14,7 @@ let package = Package(
     ],
     dependencies: [
         .package(url: "https://github.com/AppLovin/AppLovin-MAX-Swift-Package.git", from: "13.0.0"),
-        .package(url: "https://github.com/DigitalTurbine/DTExchangeSDK-iOS-SPM.git", exact: "8.5.3")
+        .package(url: "https://github.com/DigitalTurbine/DTExchangeSDK-iOS-SPM.git", exact: "8.5.4")
     ],
     targets: [
         .target(
@@ -28,8 +28,8 @@ let package = Package(
         ),
         .binaryTarget(
             name: "AppLovinMediationFyberAdapter",
-            url: "https://artifacts.applovin.com/ios/com/applovin/mediation/fyber-adapter/AppLovinMediationFyberAdapter-8.5.3.1.zip",
-            checksum: "7f2472977c2169932e2386cfc91e69d42e9ac0988fe66fcade6caa2f75116274"
+            url: "https://artifacts.applovin.com/ios/com/applovin/mediation/fyber-adapter/AppLovinMediationFyberAdapter-8.5.4.0.zip",
+            checksum: "a6cdf96233f8326ea7d4d233fdcdd6f77e2158ca19ce635db3c574b2f5320aff"
         )
     ]
 )
